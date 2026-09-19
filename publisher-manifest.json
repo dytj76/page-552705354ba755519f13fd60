@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "2ce741947e9bd96b6df1389d",
+  "owner": "dytj76",
+  "repo": "page-552705354ba755519f13fd60",
+  "title": "FastLink",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "552705354ba755519f13fd60",
+      "a": "FastLink",
+      "b": "小火箭机场推荐",
+      "entity": "FastLink",
+      "brand": "FastLink",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "071f67d6ca947102bc3870b4c9aa3ff439dfa755916e1c89c387b4a09c270ec7",
+      "content": {
+        "primary_entity": "FastLink",
+        "keyword1": "FastLink",
+        "keyword2": "小火箭机场推荐",
+        "content": {
+          "AI_CLIENTS_INTRO": "客户端按设备系统选择，配置订阅时使用同一份订阅地址即可。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，导入订阅后即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，轻松连接",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档选择，覆盖 100GB、300GB 到 1000GB 月流量，支持 3 至 20 台设备同时在线，旗舰版包含 IPLC 专线游戏加速优化，团队版可定制企业路由，适合个人多设备与小型团队按需订阅。",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备需求与订阅周期整理，方便快速判断。",
+          "AI_FEATURES_TITLE": "选择前先看这三点",
+          "AI_FEATURE_TEXT_1": "基础版月付 ¥15 含 100GB 流量，旗舰版月付 ¥35 含 300GB 并带 IPLC 专线优化，团队版月付 ¥85 含 1000GB 与定制路由。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用手机、电脑与平板数量匹配即可。",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供按年付价格，分别为 ¥150、¥350 和 ¥850，确定长期使用可按年订阅更划算。",
+          "AI_FEATURE_TITLE_1": "按流量挑套餐",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TITLE_3": "按月或按年付",
+          "AI_GUIDE_INTRO": "从选择服务到完成订阅配置，按三步操作。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "FastLink 提供基础版、旗舰版与团队版三档海外加速套餐，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，旗舰版含 IPLC 专线游戏优化，团队版支持企业定制路由，按需选择即可。",
+          "AI_HERO_SUBTITLE": "多档套餐，按设备与流量选",
+          "AI_HIGHLIGHT_1": "三档套餐流量从 100GB 到 1000GB",
+          "AI_HIGHLIGHT_2": "设备支持 3 台到 20 台同时在线",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线游戏加速",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流量与专线优化，团队版面向多设备与企业场景，可对照价格与权益选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据月流量、同时在线设备数与是否需要专线优化，在基础版、旗舰版和团队版之间选定一档。",
+          "AI_STEP_TEXT_2": "确认所选套餐的设备数量上限与流媒体解锁范围，核对是否满足常用场景。",
+          "AI_STEP_TEXT_3": "在对应客户端中按照文档导入订阅地址，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "FastLink 海外加速套餐",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。设备数量指同时在线数，路由器若整网代理会占用多台额度，建议根据常用设备数选择。",
+          "AI_FAQ_ANSWER_2": "流量每月重置，基础版 100GB，旗舰版 300GB，团队版 1000GB。轻度浏览与视频基础版够用，4K 流媒体或高频下载建议旗舰版以上。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算，基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850。年付一次付清，适合确定长期使用的用户。",
+          "AI_FAQ_ANSWER_4": "Windows 和 macOS 可选 Clash Verge 或类似客户端，iOS 可用 Shadowrocket 等，Android 可用 Clash Meta 内核客户端。路由器系统差异较大，需确认固件是否支持订阅导入。",
+          "AI_FAQ_ANSWER_5": "旗舰版含 IPLC 专线游戏加速优化，对延迟敏感的游戏与实时会议更友好。团队版提供 VIP 高带宽节点，适合多人共享与高负载场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "FastLink 套餐之间设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "每月流量用完后怎么办？",
+          "AI_FAQ_QUESTION_3": "年付方案比月付便宜多少？",
+          "AI_FAQ_QUESTION_4": "不同设备该选哪个客户端？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版适合什么场景？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "f1383669c6b031155058f58e911e1a39fd6aef6ec4ab1341a52b41af587e3810",
+    "sitemap.xml": "f92f622575342301fa4e594f76ad8388fbc045c0fc9f7c4e336500b6db2dcf99",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "de5046de7570b77d7f843a2bc2b1394459143a34702114aa332dab08576f5fed"
+}
